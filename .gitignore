@@ -1,0 +1,30 @@
+# Dependencies & Build
+node_modules/
+dist/
+build/
+.next/
+
+# Environment & Certificates
+.env
+.env.*
+!.env.example
+!.env.local.example
+*.pem
+*.key
+*.crt
+*.pfx
+
+# Databases & Logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+certs/
+
